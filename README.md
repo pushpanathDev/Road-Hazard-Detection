@@ -99,6 +99,6 @@ Datasets are not stored here; the notebooks download them.
 
 - **HRP4K:** *Scientific Data* (2026). [Zenodo 17522874](https://zenodo.org/records/17522874), CC BY 4.0
 - **RDD2022:** Arya et al. [arXiv:2209.08538](https://arxiv.org/abs/2209.08538), CC BY-SA 4.0. Used through the Kaggle "RDD2022 YOLO" copy.
-- **Demo video:** free stock clip from [SOURCE LINK], used under its free licence.
+- **Demo video:** Free stock footage sourced from [Pixabay](https://pixabay.com/videos/nature-landscape-forest-river-381868/) and used under its free content licence.
 - **Model and training:** [Ultralytics](https://github.com/ultralytics/ultralytics) YOLO26 (AGPL-3.0)
 - **Related work:** this detector was built for the Smart IoT Backpack concept (patent published 2024).
