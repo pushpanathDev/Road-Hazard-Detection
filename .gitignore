@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Ultralytics outputs and downloaded models
+runs/
+yolo26*.pt
+*.onnx
+*.engine
+
+# Datasets and caches (too large for git; rebuilt by the notebooks)
+data/
+datasets/
+hrp4k*/
+hazard_dataset/
+cache/
+*.zip
+
+# Weights: only the released model is tracked
+*.pt
+!weights/best.pt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
